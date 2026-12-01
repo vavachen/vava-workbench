@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30",
-  "season": "夏",
-  "source": "云端自动生成（GitHub Actions）：按当前季节（夏）自动筛选避暑目的地。生成于 2026-11-30",
+  "generatedAt": "2026-12-01",
+  "season": "冬",
+  "source": "云端自动生成（GitHub Actions）：按当前季节（冬）自动筛选避寒目的地。生成于 2026-12-01",
   "profile": {
     "from": "江苏镇江",
     "kid": "6岁女孩·大班",
@@ -12,131 +12,121 @@
   "weekend": [
     {
       "id": "w-1",
-      "dest": "宝华山国家森林公园",
-      "drive": "镇江出发约40分钟自驾",
-      "tag": "避暑·森林",
-      "duration": "半天",
-      "why": "森林覆盖率高，夏季比市区低3-5℃，木栈道轻徒步不暴走，寓教于乐认植物。",
+      "dest": "镇江博物馆",
+      "drive": "镇江市区约15分钟",
+      "tag": "室内·文博",
+      "duration": "2小时",
+      "why": "全室内暖气，冬日遛娃认历史，寓教于乐不挨冻。",
       "plays": [
-        "木栈道轻徒步",
-        "隆昌寺访古",
-        "林间认植物"
+        "青铜器展",
+        "少儿互动区"
       ],
-      "ticket": "成人约50元，儿童免/半",
-      "tips": "上午去更凉快；带防蚊。",
+      "ticket": "免费（预约）",
+      "tips": "周一闭馆；预约入馆。",
       "sources": [
         {
-          "title": "小红书·宝华山避暑",
-          "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%9D%E5%8D%8E%E5%B1%B1%E9%81%BF%E6%9A%91"
+          "title": "小红书·镇江博物馆",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%95%87%E6%B1%9F%E5%8D%9A%E7%89%A9%E9%A6%86"
         }
-      ],
-      "cover": "https://bkimg.cdn.bcebos.com/pic/7aec54e736d12f2eb4b4b6f148c2d5628435682f"
+      ]
     },
     {
       "id": "w-2",
-      "dest": "茅山东方盐湖城",
-      "drive": "镇江出发约1小时自驾（句容）",
-      "tag": "亲子·国风",
-      "duration": "1天",
-      "why": "室内场馆+户外山水，夏季有戏水区，低强度全天玩。",
+      "dest": "中国醋文化博物馆",
+      "drive": "镇江市区（丹徒）约20分钟",
+      "tag": "室内·科普",
+      "duration": "2小时",
+      "why": "室内空调，冬日避寒+手工制醋体验，寓教于乐。",
       "plays": [
-        "道文化场馆",
-        "夏季戏水",
-        "夜游灯光"
+        "醋史展",
+        "手工体验"
       ],
-      "ticket": "成人约150元，儿童约80元",
-      "tips": "工作日人少；备换洗衣物。",
+      "ticket": "成人约30元，儿童免",
+      "tips": "空调足。",
       "sources": [
         {
-          "title": "小红书·东方盐湖城亲子",
-          "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%9C%E6%96%B9%E7%9B%90%E6%B9%96%E5%9F%8E%E4%BA%B2%E5%AD%90"
+          "title": "小红书·镇江醋博",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%95%87%E6%B1%9F%E9%86%8B%E6%96%87%E5%8C%96"
         }
-      ],
-      "cover": "https://baikebcs.bdimg.com/baike-cms/icon/%E4%B8%9C%E6%96%B9%E7%9B%90%E6%B9%96%E5%9F%8E.jpg"
+      ]
     },
     {
       "id": "w-3",
-      "dest": "南京红山森林动物园",
-      "drive": "镇江出发约1.5小时自驾",
-      "tag": "动物·科普",
+      "dest": "南京海底世界",
+      "drive": "镇江约1.5小时自驾",
+      "tag": "室内·海洋",
       "duration": "半天",
-      "why": "本土动物馆+放养区，寓教于乐认动物，树荫多夏季不晒。",
+      "why": "全室内恒温，冬日看海洋生物，小女孩最爱。",
       "plays": [
-        "本土物种馆",
-        "放养区小火车",
-        "儿童乐园"
+        "海底隧道",
+        "海豚表演"
       ],
-      "ticket": "成人约40元，儿童约20元",
-      "tips": "早场动物活跃；推车友好。",
+      "ticket": "成人约150元，儿童约90元",
+      "tips": "避开周末高峰。",
       "sources": [
         {
-          "title": "小红书·红山动物园遛娃",
-          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BA%A2%E5%B1%B1%E5%8A%A8%E7%89%A9%E5%9B%AD%E9%81%BF%E6%9A%91"
+          "title": "抖音·南京海底世界",
+          "url": "https://www.douyin.com/search/%E5%8D%97%E4%BA%AC%E6%B5%B7%E5%BA%95%E4%B8%96%E7%95%8C"
         }
-      ],
-      "cover": "https://bkimg.cdn.bcebos.com/pic/5366c2247b8904f3d2f4d3c4e7e9a1d8"
+      ]
     },
     {
       "id": "w-4",
-      "dest": "开心休博园（世业洲）",
-      "drive": "镇江市区过润扬大桥约30分钟",
-      "tag": "夜场·游乐",
-      "duration": "傍晚-夜",
-      "why": "夏季夜场凉快，无动力设施+水乐园，低强度适合小女孩。",
+      "dest": "常州恐龙园（室内馆）",
+      "drive": "镇江约1小时自驾",
+      "tag": "室内·游乐",
+      "duration": "1天",
+      "why": "恐龙基因研究中心等室内馆恒温，冬日也能玩。",
       "plays": [
-        "夜场灯光",
-        "水乐园",
-        "无动力攀爬"
+        "室内恐龙馆",
+        "4D影院"
       ],
-      "ticket": "夜场约60元",
-      "tips": "带泳衣；夜场18:00后入园。",
+      "ticket": "成人约260元，儿童约130元",
+      "tips": "优先室内项目。",
       "sources": [
         {
-          "title": "抖音·世业洲开心休博园",
-          "url": "https://www.douyin.com/search/%E5%BC%80%E5%BF%83%E4%BC%91%E5%8D%9A%E5%9B%AD"
+          "title": "小红书·常州恐龙园冬季",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%B8%E5%B7%9E%E6%81%90%E9%BE%99%E5%9B%AD"
         }
       ]
     },
     {
       "id": "w-5",
-      "dest": "中国醋文化博物馆",
-      "drive": "镇江市区（丹徒），约20分钟自驾",
-      "tag": "室内·科普",
-      "duration": "2小时",
-      "why": "全室内空调，讲镇江醋历史，寓教于乐+手工体验，夏季避暑首选。",
+      "dest": "扬州瘦西湖",
+      "drive": "镇江约1小时自驾（润扬大桥）",
+      "tag": "户外·暖阳",
+      "duration": "半天",
+      "why": "冬日晴天午后暖阳散步，低强度，园林景致。",
       "plays": [
-        "醋史展览",
-        "手工制醋体验",
-        "文创店"
+        "湖畔步道",
+        "五亭桥"
       ],
-      "ticket": "成人约30元，儿童免",
-      "tips": "空调足；可买伴手礼。",
+      "ticket": "约60元",
+      "tips": "选晴天午后；带围巾。",
       "sources": [
         {
-          "title": "小红书·镇江醋文化博物馆",
-          "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%95%87%E6%B1%9F%E9%86%8B%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86"
+          "title": "小红书·扬州瘦西湖",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%98%A6%E8%A5%BF%E6%B9%96"
         }
-      ],
-      "cover": "https://bkimg.cdn.bcebos.com/pic/9d82d158ccbf6c81800a1b9f3d3a2b0e"
+      ]
     },
     {
       "id": "w-6",
-      "dest": "七峰湖（丹阳）",
-      "drive": "镇江出发约1小时自驾",
-      "tag": "湖滨·放松",
+      "dest": "镇江圌山",
+      "drive": "镇江新区约30分钟",
+      "tag": "户外·登山",
       "duration": "半天",
-      "why": "湖边步道平缓，夏季傍晚凉风，低强度散步放空。",
+      "why": "冬日晴朗登山暖身，低强度步道，登高看长江。",
       "plays": [
-        "环湖步道",
-        "亲水平台",
-        "野餐"
+        "登山步道",
+        "塔影湖"
       ],
       "ticket": "免费",
-      "tips": "傍晚去最舒服；带野餐垫。",
+      "tips": "晴天去；穿防滑鞋。",
       "sources": [
         {
-          "title": "抖音·丹阳七峰湖",
-          "url": "https://www.douyin.com/search/%E4%B8%83%E5%B3%B0%E6%B9%96"
+          "title": "抖音·镇江圌山",
+          "url": "https://www.douyin.com/search/%E5%9C%8C%E5%B1%B1"
         }
       ]
     }
@@ -144,54 +134,46 @@
   "longtrip": [
     {
       "id": "l-1",
-      "dest": "云南·昆明—大理",
-      "days": 6,
-      "season": "夏",
-      "fromTrans": "镇江→昆明：飞机约3h（禄口/奔牛机场）；或高铁至昆明南约10h。昆明→大理：高铁2h。",
-      "ticketTip": "机票用携程/航司APP提前15天蹲特价；高铁12306官方购票最稳。",
+      "dest": "海南·三亚",
+      "days": 5,
+      "season": "冬",
+      "fromTrans": "镇江→三亚：飞机约3h（直飞或经停）。",
+      "ticketTip": "冬季海南旺季，机票提前30天订；酒店用携程比价。",
       "route": [
         {
           "day": 1,
-          "spot": "昆明·滇池+翠湖",
-          "trans": "飞机落地租车/地铁",
+          "spot": "三亚·亚龙湾",
+          "trans": "机场租车",
           "dur": "半天",
-          "ticket": "免费",
-          "play": "看红嘴鸥（冬）/避暑漫步"
+          "ticket": "免费沙滩",
+          "play": "避寒玩沙"
         },
         {
           "day": 2,
-          "spot": "昆明→大理",
-          "trans": "高铁",
-          "dur": "2h",
-          "ticket": "约145元",
-          "play": "车上休息"
+          "spot": "三亚·蜈支洲岛",
+          "trans": "船",
+          "dur": "1天",
+          "ticket": "船票+门票约170元",
+          "play": "浮潜（大童）"
         },
         {
           "day": 3,
-          "spot": "大理·洱海骑行",
-          "trans": "租电动车",
-          "dur": "1天",
-          "ticket": "租车约80元",
-          "play": "低强度环海"
+          "spot": "三亚·南山",
+          "trans": "包车",
+          "dur": "半天",
+          "ticket": "约120元",
+          "play": "文化+椰林"
         },
         {
           "day": 4,
-          "spot": "大理·喜洲古镇",
-          "trans": "包车",
+          "spot": "三亚·海棠湾",
+          "trans": "公交",
           "dur": "半天",
           "ticket": "免费",
-          "play": "田园+扎染体验"
+          "play": "亲子水寨"
         },
         {
           "day": 5,
-          "spot": "大理·苍山",
-          "trans": "索道",
-          "dur": "半天",
-          "ticket": "索道约90元",
-          "play": "避暑森林"
-        },
-        {
-          "day": 6,
           "spot": "返程",
           "trans": "飞机",
           "dur": "3h",
@@ -202,92 +184,187 @@
       "budget": [
         {
           "cat": "交通",
-          "item": "往返机票+高铁+租车",
-          "price": "约3200元/人",
+          "item": "往返机票",
+          "price": "约2600元/人",
           "src": "携程"
         },
         {
           "cat": "住宿",
-          "item": "亲子酒店5晚",
-          "price": "约2500元",
-          "src": "携程/美团"
+          "item": "4晚亲子",
+          "price": "约4000元",
+          "src": "携程"
         },
         {
           "cat": "门票",
-          "item": "索道+体验",
-          "price": "约400元",
-          "src": "景区官方"
+          "item": "岛+南山",
+          "price": "约300元",
+          "src": "官方"
         },
         {
           "cat": "餐饮",
-          "item": "6天",
-          "price": "约1800元",
+          "item": "5天",
+          "price": "约2000元",
           "src": "—"
         }
       ],
       "stay": [
-        "大理选洱海边的亲子民宿",
-        "昆明住翠湖附近方便"
+        "海棠湾亲子酒店带水寨",
+        "亚龙湾沙细"
       ],
       "eat": [
-        "过桥米线",
-        "白族三道茶",
-        "野生菌火锅（夏）"
+        "清补凉",
+        "椰子鸡",
+        "海鲜（避坑加工店）"
       ],
       "luggage": [
-        "防晒+薄外套（早晚凉）",
-        "儿童晕车药",
-        "洱海骑行头盔"
+        "夏装+防晒",
+        "儿童泳具",
+        "遮阳帽"
       ],
       "sources": [
         {
-          "title": "小红书·昆明大理亲子避暑",
-          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%86%E6%98%8E%E5%A4%A7%E7%90%86%E4%BA%B2%E5%AD%90"
+          "title": "小红书·三亚亲子避寒",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%89%E4%BA%9A%E4%BA%B2%E5%AD%90"
         }
       ]
     },
     {
       "id": "l-2",
-      "dest": "贵州·贵阳—安顺—六盘水",
-      "days": 5,
-      "season": "夏",
-      "fromTrans": "镇江→贵阳：飞机约2.5h；贵阳→安顺高铁0.5h；安顺→六盘水高铁1.5h。",
-      "ticketTip": "黄果树门票官方公众号预约；高铁12306。六盘水被称为\"中国凉都\"，夏季均温19℃。",
+      "dest": "云南·西双版纳",
+      "days": 6,
+      "season": "冬",
+      "fromTrans": "镇江→版纳：飞机约3.5h（经昆明转或直飞）。",
+      "ticketTip": "冬季版纳温暖（均温25℃），机票提前订；告庄住宿多。",
       "route": [
         {
           "day": 1,
-          "spot": "贵阳·黔灵山公园",
-          "trans": "市区公交",
-          "dur": "半天",
+          "spot": "版纳·告庄",
+          "trans": "机场打车",
+          "dur": "傍晚",
           "ticket": "免费",
-          "play": "看猕猴"
+          "play": "星光夜市"
         },
         {
           "day": 2,
-          "spot": "安顺·黄果树瀑布",
-          "trans": "大巴/租车",
+          "spot": "版纳·植物园",
+          "trans": "包车",
           "dur": "1天",
-          "ticket": "约160元",
-          "play": "避暑瀑布群"
+          "ticket": "约80元",
+          "play": "热带植物"
         },
         {
           "day": 3,
-          "spot": "安顺→六盘水",
-          "trans": "高铁",
-          "dur": "1.5h",
-          "ticket": "约120元",
-          "play": "车上休息"
+          "spot": "版纳·野象谷",
+          "trans": "专线车",
+          "dur": "半天",
+          "ticket": "约60元",
+          "play": "看大象"
         },
         {
           "day": 4,
-          "spot": "六盘水·乌蒙大草原",
-          "trans": "包车",
-          "dur": "1天",
-          "ticket": "约60元",
-          "play": "19℃草原"
+          "spot": "版纳·曼听公园",
+          "trans": "公交",
+          "dur": "半天",
+          "ticket": "约40元",
+          "play": "傣王御花园"
         },
         {
           "day": 5,
+          "spot": "版纳·傣族园",
+          "trans": "包车",
+          "dur": "半天",
+          "ticket": "约45元",
+          "play": "泼水体验"
+        },
+        {
+          "day": 6,
+          "spot": "返程",
+          "trans": "飞机",
+          "dur": "3.5h",
+          "ticket": "—",
+          "play": "—"
+        }
+      ],
+      "budget": [
+        {
+          "cat": "交通",
+          "item": "机票+当地",
+          "price": "约3000元/人",
+          "src": "携程"
+        },
+        {
+          "cat": "住宿",
+          "item": "5晚",
+          "price": "约2200元",
+          "src": "美团"
+        },
+        {
+          "cat": "门票",
+          "item": "植物园+象谷等",
+          "price": "约250元",
+          "src": "官方"
+        },
+        {
+          "cat": "餐饮",
+          "item": "6天",
+          "price": "约1500元",
+          "src": "—"
+        }
+      ],
+      "stay": [
+        "告庄附近方便夜市"
+      ],
+      "eat": [
+        "傣味烧烤",
+        "菠萝饭",
+        "香茅草烤鱼"
+      ],
+      "luggage": [
+        "夏装+薄外套（夜凉）",
+        "防蚊",
+        "遮阳帽"
+      ],
+      "sources": [
+        {
+          "title": "抖音·西双版纳避寒",
+          "url": "https://www.douyin.com/search/%E8%A5%BF%E5%8F%8C%E7%89%88%E7%BA%B3"
+        }
+      ]
+    },
+    {
+      "id": "l-3",
+      "dest": "广西北海",
+      "days": 4,
+      "season": "冬",
+      "fromTrans": "镇江→北海：飞机约2.5h（经停）或高铁至南宁转动车。",
+      "ticketTip": "冬季北海温暖；银滩免费，侨港风情街小吃多。",
+      "route": [
+        {
+          "day": 1,
+          "spot": "北海·银滩",
+          "trans": "市区公交",
+          "dur": "半天",
+          "ticket": "免费",
+          "play": "避寒沙滩"
+        },
+        {
+          "day": 2,
+          "spot": "北海·涠洲岛",
+          "trans": "船",
+          "dur": "1天",
+          "ticket": "船票+上岛约150元",
+          "play": "火山岛"
+        },
+        {
+          "day": 3,
+          "spot": "北海·侨港",
+          "trans": "公交",
+          "dur": "傍晚",
+          "ticket": "免费",
+          "play": "风情街小吃"
+        },
+        {
+          "day": 4,
           "spot": "返程",
           "trans": "飞机",
           "dur": "2.5h",
@@ -298,125 +375,46 @@
       "budget": [
         {
           "cat": "交通",
-          "item": "机票+高铁+当地",
-          "price": "约2800元/人",
-          "src": "携程/12306"
+          "item": "机票+船",
+          "price": "约2400元/人",
+          "src": "携程"
         },
         {
           "cat": "住宿",
-          "item": "4晚",
-          "price": "约1600元",
+          "item": "3晚",
+          "price": "约1500元",
           "src": "美团"
         },
         {
           "cat": "门票",
-          "item": "黄果树+草原",
-          "price": "约220元",
+          "item": "上岛费",
+          "price": "约150元",
           "src": "官方"
         },
         {
           "cat": "餐饮",
-          "item": "5天",
-          "price": "约1200元",
+          "item": "4天",
+          "price": "约1000元",
           "src": "—"
         }
       ],
       "stay": [
-        "六盘水住市区（凉都）",
-        "黄果树住景区附近省时间"
+        "银滩附近",
+        "涠洲岛住石螺口"
       ],
       "eat": [
-        "酸汤鱼",
-        "折耳根（谨慎）",
-        "烙锅"
+        "虾饼",
+        "蟹仔粉",
+        "糖水"
       ],
       "luggage": [
-        "薄外套（草原温差）",
-        "防滑鞋",
-        "雨具"
+        "夏装+防晒",
+        "儿童泳具"
       ],
       "sources": [
         {
-          "title": "抖音·六盘水避暑",
-          "url": "https://www.douyin.com/search/%E5%85%AD%E7%9B%98%E6%B0%B4%E9%81%BF%E6%9A%91"
-        }
-      ]
-    },
-    {
-      "id": "l-3",
-      "dest": "河北·承德",
-      "days": 3,
-      "season": "夏",
-      "fromTrans": "镇江→承德：飞机到北京/天津转高铁约1h；或高铁直达承德南约6h。",
-      "ticketTip": "避暑山庄门票官方预约；高铁12306。承德夏季均温约25℃，清代皇家避暑地。",
-      "route": [
-        {
-          "day": 1,
-          "spot": "承德·避暑山庄",
-          "trans": "市区",
-          "dur": "1天",
-          "ticket": "约90元",
-          "play": "皇家园林避暑"
-        },
-        {
-          "day": 2,
-          "spot": "承德·普陀宗乘之庙",
-          "trans": "公交",
-          "dur": "半天",
-          "ticket": "约80元",
-          "play": "小布达拉宫"
-        },
-        {
-          "day": 3,
-          "spot": "返程",
-          "trans": "高铁",
-          "dur": "6h",
-          "ticket": "—",
-          "play": "—"
-        }
-      ],
-      "budget": [
-        {
-          "cat": "交通",
-          "item": "高铁往返",
-          "price": "约1200元/人",
-          "src": "12306"
-        },
-        {
-          "cat": "住宿",
-          "item": "2晚",
-          "price": "约800元",
-          "src": "美团"
-        },
-        {
-          "cat": "门票",
-          "item": "山庄+庙群",
-          "price": "约170元",
-          "src": "官方"
-        },
-        {
-          "cat": "餐饮",
-          "item": "3天",
-          "price": "约600元",
-          "src": "—"
-        }
-      ],
-      "stay": [
-        "住避暑山庄附近"
-      ],
-      "eat": [
-        "承德烧饼",
-        "驴打滚",
-        "满族八大碗"
-      ],
-      "luggage": [
-        "薄外套",
-        "舒适步行鞋"
-      ],
-      "sources": [
-        {
-          "title": "小红书·承德避暑",
-          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%89%BF%E5%BE%B7%E9%81%BF%E6%9A%91"
+          "title": "小红书·北海避寒",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8C%97%E6%B5%B7%E4%BA%B2%E5%AD%90"
         }
       ]
     }
